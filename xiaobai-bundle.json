@@ -1,0 +1,8 @@
+{
+  "name": "dsh-xiaobai-ledger",
+  "version": "0.52.0",
+  "license": "MIT",
+  "repository": "https://github.com/LGZX2233/xiaobai",
+  "skillsPath": "vendor/skills",
+  "workbenchClientPath": "vendor/hannes-workbench/client"
+}

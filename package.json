@@ -1,0 +1,59 @@
+{
+  "name": "dsh-xiaobai-ledger",
+  "version": "0.52.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "Local SQLite engineering ledger and workbench for DSH: module dependency map, requirement version diff, human approval snapshots, and SHA-256 cross-session handoffs.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "ledger",
+    "handoff",
+    "workbench",
+    "sqlite",
+    "mcp",
+    "xiaobai"
+  ],
+  "homepage": "https://github.com/LGZX2233/xiaobai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LGZX2233/dsh-xiaobai-ledger.git"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.0"
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./native-tools": "./native-tools.mjs",
+    "./workbench": "./workbench/index.mjs"
+  },
+  "bin": {
+    "dsh-xiaobai-setup": "./bin/setup.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "auto-config.mjs",
+    "probe_runtime.py",
+    "cordis.patch.yml",
+    "xiaobai-bundle.json",
+    "helper-bridge.mjs",
+    "host.mjs",
+    "frontend_helper.py",
+    "module-collaboration-boundary.mjs",
+    "native-*.mjs",
+    "project-resolver.mjs",
+    "project_registration.py",
+    "panel/",
+    "workbench/",
+    "vendor/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ]
+}
