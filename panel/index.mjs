@@ -1,15 +1,13 @@
-import { execFile } from 'node:child_process'
+import { execute } from '../python-runner.mjs'
 import { realpath } from 'node:fs/promises'
 import { isAbsolute } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { promisify } from 'node:util'
 
 export const name = 'kernel-panel'
 export const inject = ['connection', 'sessionPersistence', 'webServer']
 
 const snapshotPath = '/project-kernel/snapshot'
 const script = fileURLToPath(new URL('./snapshot.py', import.meta.url))
-const execute = promisify(execFile)
 
 function reply(res, status, body) {
   res.statusCode = status

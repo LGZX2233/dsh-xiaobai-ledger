@@ -1,8 +1,6 @@
-import { execFile } from 'node:child_process'
+import { execute } from './python-runner.mjs'
 import { fileURLToPath } from 'node:url'
-import { promisify } from 'node:util'
 
-const execute = promisify(execFile)
 const continuity = fileURLToPath(new URL('./panel/continuity.py', import.meta.url))
 const workspace = fileURLToPath(new URL('./panel/workspace.py', import.meta.url))
 

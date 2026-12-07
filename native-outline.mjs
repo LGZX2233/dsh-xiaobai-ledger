@@ -1,12 +1,10 @@
-import { execFile } from 'node:child_process'
+import { execute } from './python-runner.mjs'
 import { createHash } from 'node:crypto'
 import { fileURLToPath } from 'node:url'
-import { promisify } from 'node:util'
 
 import { createHostResultsReader, workspacePathKey } from './workbench/host-results.mjs'
 import { projectDiscussionPin } from './vendor/hannes-workbench/client/module-ide/module-proposals.js'
 
-const execute = promisify(execFile)
 const helper = fileURLToPath(new URL('./panel/outline.py', import.meta.url))
 // Installed DSH accepts a narrower schema dialect than the Kernel's writer.
 // Size bounds remain enforced by the writer after deserialization.

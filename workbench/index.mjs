@@ -1,9 +1,8 @@
-import { execFile } from 'node:child_process'
+import { execute } from '../python-runner.mjs'
 import { createHash, randomUUID } from 'node:crypto'
 import { lstat, mkdir, readdir, readFile, realpath, rename, stat, unlink, writeFile } from 'node:fs/promises'
 import { isAbsolute, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { promisify } from 'node:util'
 import { applyLocalBundleDefaults } from '../auto-config.mjs'
 import { createInboxReader, inboxCursorSchema } from '../vendor/hannes-workbench/server/inbox.mjs'
 import { createProjectImpactInboxSource } from '../vendor/hannes-workbench/server/inbox-sources.mjs'
@@ -31,7 +30,6 @@ import { maintenanceNodeId, readMaintenanceDocument, readModuleRecords, readModu
 export const name = 'kernel-workbench'
 export const inject = ['connection', 'sessionPersistence', 'webServer']
 
-const execute = promisify(execFile)
 const assetRoot = fileURLToPath(new URL('../vendor/hannes-workbench/client/', import.meta.url))
 const projection = fileURLToPath(new URL('../panel/workspace.py', import.meta.url))
 const learningProjection = fileURLToPath(new URL('../panel/learning.py', import.meta.url))

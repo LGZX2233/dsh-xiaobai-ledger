@@ -1,12 +1,10 @@
-import { execFile } from 'node:child_process'
+import { execute } from './python-runner.mjs'
 import { createHash } from 'node:crypto'
 import { mkdir, stat, unlink, writeFile } from 'node:fs/promises'
 import { isAbsolute, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { promisify } from 'node:util'
 import { sessionDirectory, workspacePathKey } from './workbench/host-results.mjs'
 
-const execute = promisify(execFile)
 const helper = fileURLToPath(new URL('./project_registration.py', import.meta.url))
 
 export function rootSession(snapshot) {

@@ -39,6 +39,7 @@
   "files": [
     "index.mjs",
     "auto-config.mjs",
+    "python-runner.mjs",
     "probe_runtime.py",
     "cordis.patch.yml",
     "xiaobai-bundle.json",
