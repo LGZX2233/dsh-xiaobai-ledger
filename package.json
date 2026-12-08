@@ -14,7 +14,7 @@
     "mcp",
     "xiaobai"
   ],
-  "homepage": "https://github.com/LGZX2233/xiaobai",
+  "homepage": "https://github.com/LGZX2233/xiaobai2233",
   "repository": {
     "type": "git",
     "url": "https://github.com/LGZX2233/dsh-xiaobai-ledger.git"
@@ -53,6 +53,7 @@
     "panel/",
     "workbench/",
     "vendor/",
+    "docs/",
     "bin/",
     "README.md",
     "LICENSE"

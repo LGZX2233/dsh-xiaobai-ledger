@@ -5,4 +5,4 @@
 - 模块工作收尾时，写明采用结论、验证结果与剩余未验项，并从原入口读回核对。
 - 外部效果处于 `unknown` 时，先按原幂等键或原回执只读对账，避免重复写入。
 
-仓库文档总入口：https://github.com/LGZX2233/xiaobai/blob/main/project-package/docs/README.md
+仓库文档总入口：https://github.com/LGZX2233/xiaobai2233/blob/main/project-package/docs/README.md

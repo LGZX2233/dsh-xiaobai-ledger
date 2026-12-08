@@ -8,4 +8,4 @@
 - **reuse_benefit（复用收益）**：0=无预期收益或增加负担；1=有局部收益；2=有同条件对照证据减少重复或错误。
 - **maintainability（可维护与可读性）**：0=过重或难以继续维护；1=有可识别维护成本；2=精简易读。
 
-完整规范与边界见：https://github.com/LGZX2233/xiaobai/blob/main/project-package/docs/architecture/skill-growth.md
+完整规范与边界见：https://github.com/LGZX2233/xiaobai2233/blob/main/project-package/docs/architecture/skill-growth.md
