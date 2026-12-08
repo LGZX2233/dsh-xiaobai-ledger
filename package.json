@@ -17,7 +17,7 @@
   "homepage": "https://github.com/LGZX2233/xiaobai2233",
   "repository": {
     "type": "git",
-    "url": "https://github.com/LGZX2233/dsh-xiaobai-ledger.git"
+    "url": "git+https://github.com/LGZX2233/dsh-xiaobai-ledger.git"
   },
   "engines": {
     "node": ">=22",
@@ -29,7 +29,7 @@
     "./workbench": "./workbench/index.mjs"
   },
   "bin": {
-    "dsh-xiaobai-setup": "./bin/setup.mjs"
+    "dsh-xiaobai-setup": "bin/setup.mjs"
   },
   "dsh": {
     "bundle": {
